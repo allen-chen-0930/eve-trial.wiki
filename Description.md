@@ -4,7 +4,7 @@ Eve helps users identifying trend patterns and their fibonacci levels. Once the 
 
 ## [1.1] Introduction Into Details-Settings (Options)
 
-Please read this paragraph with the gif url below, [https://media.giphy.com/media/EKzs0itqWzvkdeMreH/source.gif].
+Please read this paragraph with the gif url below, [[Eve-v1.3-Before-Settings](https://media.giphy.com/media/EKzs0itqWzvkdeMreH/source.gif)].
 Before turning on Eve, you need to check some settings. Open up the Options dialog (Tools->Options), then check these two tabs, Expert Advisors and Notifications.
 In the Expert Advisor tab, add two urls into the Web Request List, "http://zfold.net" and "zfold.net" then click the following check boxes (Allow DLL Imports, Allow WebRequest for listed URL).
 In the Notifications tab, do make sure the two check boxes checked and your MetaQuoteIs Id typed in (Enable Push notifications, Notify of trade transactions). 
@@ -13,7 +13,7 @@ Click the “OK” button after the above things done.
 
 ## [1.2] Introduction Into Details-Settings (Eve)
 
-Please read this paragraph with the gif url below, [https://media.giphy.com/media/DhPkQNYkccZ0hdzucs/source.gif]. 
+Please read this paragraph with the gif url below, [[Eve-Trial-v1.3-Settings](https://media.giphy.com/media/DhPkQNYkccZ0hdzucs/source.gif)]. 
 Before turning on Eve, you need to check some settings. Open up the Eve dialog then check the first tab, Common tab.
 In the Eve Trial Version, only EURUSD symbol is available. Eve Trial Version would be auto-shut down once
 it's attached to any other symbols rather than EURUSD.
@@ -55,7 +55,7 @@ You could adjust there input variables on your own or just leave them with defau
 ## [1.2] Introduction Into Details-Panel/Chart/Notice
 
 Please read this paragraph with the gif url below.
-[https://media.giphy.com/media/jgbzR8Psr0c3BOL8do/source.gif]
+[[Eve-Trial-v1.3-Execution](https://media.giphy.com/media/jgbzR8Psr0c3BOL8do/source.gif)]
 After Eve turned on, you could see how it work like the gif url listed above.
 
 ### [1.2][Panel]
